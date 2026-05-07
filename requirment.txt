@@ -1,0 +1,13 @@
+# Core dependencies for Visual Arts Learning Agent
+openai==1.54.0
+python-dotenv==1.0.1
+Pillow==10.4.0
+gradio==4.44.0
+pydantic==2.9.2
+
+# Additional APIs
+tavily-python==0.5.0
+requests==2.32.3
+
+# Optional: for enhanced features
+numpy==1.26.4
